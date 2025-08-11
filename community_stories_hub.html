@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مجتمع سواح - قصص وتجارب المسافرين | Sawah Community</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsawahtrav5582back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-body">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-subtle sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                        <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                        <circle cx="20" cy="20" r="3" fill="white"/>
+                    </svg>
+                    <span class="mr-3 text-2xl font-headlines font-bold text-primary">سواح</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-reverse space-x-8">
+                    <a href="homepage_travel_experience_platform.html" class="text-text-secondary hover:text-primary transition-smooth">الرئيسية</a>
+                    <a href="destination_discovery_hub.html" class="text-text-secondary hover:text-primary transition-smooth">الوجهات</a>
+                    <a href="trip_planning_suite.html" class="text-text-secondary hover:text-primary transition-smooth">خطط رحلتك</a>
+                    <a href="community_stories_hub.html" class="text-primary font-semibold">مجتمع المسافرين</a>
+                    <a href="personal_travel_dashboard.html" class="text-text-secondary hover:text-primary transition-smooth">لوحة التحكم</a>
+                    <a href="trust_support_center.html" class="text-text-secondary hover:text-primary transition-smooth">الدعم</a>
+                </div>
+
+                <!-- Language & Currency Toggle -->
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <select class="text-sm border-hairline rounded-md px-2 py-1">
+                        <option>AED</option>
+                        <option>SAR</option>
+                        <option>USD</option>
+                    </select>
+                    <button class="text-sm text-text-secondary hover:text-primary">EN</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-accent-50 py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl md:text-6xl font-accent font-bold text-text-primary mb-6">
+                    مجتمع المسافرين
+                </h1>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto mb-8">
+                    شارك تجاربك الثقافية الأصيلة واكتشف قصص ملهمة من مسافرين حول العالم
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button class="bg-primary hover:bg-primary-600 text-white px-8 py-3 rounded-lg font-cta font-semibold transition-smooth">
+                        شارك قصتك
+                    </button>
+                    <button class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-lg font-cta font-semibold transition-smooth">
+                        تصفح القصص
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Stats -->
+    <section class="py-8 bg-white border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-primary mb-2">12,847</div>
+                    <div class="text-sm text-text-secondary">قصة مشتركة</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-secondary mb-2">89</div>
+                    <div class="text-sm text-text-secondary">دولة مُستكشفة</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-accent mb-2">45,623</div>
+                    <div class="text-sm text-text-secondary">صورة ثقافية</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-success mb-2">2,156</div>
+                    <div class="text-sm text-text-secondary">سفير ثقافي</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Categories Filter -->
+    <section class="py-8 bg-surface">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap gap-4 justify-center">
+                <button class="bg-primary text-white px-6 py-3 rounded-full font-medium transition-smooth shadow-subtle">
+                    جميع القصص
+                </button>
+                <button class="bg-white text-text-primary hover:bg-accent hover:text-white px-6 py-3 rounded-full font-medium transition-smooth border border-hairline">
+                    الرحلات المقدسة
+                </button>
+                <button class="bg-white text-text-primary hover:bg-accent hover:text-white px-6 py-3 rounded-full font-medium transition-smooth border border-hairline">
+                    مغامرات العائلة
+                </button>
+                <button class="bg-white text-text-primary hover:bg-accent hover:text-white px-6 py-3 rounded-full font-medium transition-smooth border border-hairline">
+                    الانغماس الثقافي
+                </button>
+                <button class="bg-white text-text-primary hover:bg-accent hover:text-white px-6 py-3 rounded-full font-medium transition-smooth border border-hairline">
+                    الجواهر المخفية
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main Feed -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Featured Story -->
+                    <article class="bg-white rounded-xl shadow-prominent overflow-hidden">
+                        <div class="relative h-80">
+                            <img src="https://images.pexels.com/photos/8969226/pexels-photo-8969226.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Ramadan Experience in Cairo" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                            <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">
+                                قصة مميزة
+                            </div>
+                            <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                                <h2 class="text-2xl font-headlines font-bold text-white mb-2">
+                                    رمضان في القاهرة: تجربة روحانية لا تُنسى
+                                </h2>
+                                <p class="text-white opacity-90 text-sm">
+                                    كيف غيّرت تجربة الإفطار مع عائلة مصرية نظرتي للضيافة العربية
+                                </p>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center space-x-reverse space-x-4 mb-4">
+                                <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Ahmed Al-Rashid" class="w-12 h-12 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div>
+                                    <h3 class="font-semibold text-text-primary">أحمد الراشد</h3>
+                                    <p class="text-sm text-text-secondary">مهندس من الرياض • منذ 3 أيام</p>
+                                </div>
+                                <div class="mr-auto flex items-center space-x-reverse space-x-2">
+                                    <span class="bg-success-100 text-success px-2 py-1 rounded-full text-xs font-medium">
+                                        سفير ثقافي
+                                    </span>
+                                </div>
+                            </div>
+                            <p class="text-text-secondary mb-6 leading-relaxed">
+                                "في ليلة من ليالي رمضان المباركة، دُعيت لتناول الإفطار مع عائلة مصرية في حي القاهرة القديمة. 
+                                لم أتوقع أن تكون هذه التجربة نقطة تحول في فهمي للثقافة العربية والضيافة الإسلامية..."
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-reverse space-x-6 text-sm text-text-secondary">
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                        </svg>
+                                        <span>247</span>
+                                    </button>
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>89</span>
+                                    </button>
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M15 8a3 3 0 10-2.977-2.63l-4.94 2.47a3 3 0 100 4.319l4.94 2.47a3 3 0 10.895-1.789l-4.94-2.47a3.027 3.027 0 000-.74l4.94-2.47C13.456 7.68 14.19 8 15 8z"/>
+                                        </svg>
+                                        <span>34</span>
+                                    </button>
+                                </div>
+                                <button class="text-primary hover:text-primary-700 font-medium text-sm">
+                                    اقرأ المزيد ←
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Regular Stories -->
+                    <article class="bg-white rounded-xl shadow-subtle overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center space-x-reverse space-x-4 mb-4">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Fatima Al-Zahra" class="w-12 h-12 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c0763c5d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div>
+                                    <h3 class="font-semibold text-text-primary">فاطمة الزهراء</h3>
+                                    <p class="text-sm text-text-secondary">طبيبة من دبي • منذ 5 أيام</p>
+                                </div>
+                                <div class="mr-auto">
+                                    <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-medium">
+                                        الرحلات المقدسة
+                                    </span>
+                                </div>
+                            </div>
+                            <h2 class="text-xl font-headlines font-semibold mb-3">
+                                العمرة مع الأطفال: دروس في الصبر والإيمان
+                            </h2>
+                            <p class="text-text-secondary mb-4 leading-relaxed">
+                                "أخذت أطفالي الثلاثة لأداء العمرة لأول مرة. كانت تجربة مليئة بالتحديات والبركات. 
+                                تعلمت أن الحج مع الأطفال يتطلب تحضيراً مختلفاً تماماً..."
+                            </p>
+                            <div class="grid grid-cols-3 gap-2 mb-4">
+                                <img src="https://images.pixabay.com/photo/2019/08/12/16/32/kaaba-4400747_1280.jpg" alt="Kaaba with family" class="w-full h-24 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <img src="https://images.pexels.com/photos/8969226/pexels-photo-8969226.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&dpr=2" alt="Family prayer" class="w-full h-24 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <img src="https://images.pixabay.com/photo/2020/01/09/01/00/petra-4751274_1280.jpg" alt="Children learning" class="w-full h-24 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-reverse space-x-6 text-sm text-text-secondary">
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                        </svg>
+                                        <span>156</span>
+                                    </button>
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>42</span>
+                                    </button>
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M15 8a3 3 0 10-2.977-2.63l-4.94 2.47a3 3 0 100 4.319l4.94 2.47a3 3 0 10.895-1.789l-4.94-2.47a3.027 3.027 0 000-.74l4.94-2.47C13.456 7.68 14.19 8 15 8z"/>
+                                        </svg>
+                                        <span>18</span>
+                                    </button>
+                                </div>
+                                <button class="text-primary hover:text-primary-700 font-medium text-sm">
+                                    اقرأ المزيد ←
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Photo Contest Entry -->
+                    <article class="bg-white rounded-xl shadow-subtle overflow-hidden">
+                        <div class="p-6">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center space-x-reverse space-x-4">
+                                    <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Omar Al-Mansouri" class="w-12 h-12 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div>
+                                        <h3 class="font-semibold text-text-primary">عمر المنصوري</h3>
+                                        <p class="text-sm text-text-secondary">مصور من الكويت • منذ أسبوع</p>
+                                    </div>
+                                </div>
+                                <span class="bg-warning-100 text-warning px-3 py-1 rounded-full text-xs font-medium">
+                                    مسابقة التصوير
+                                </span>
+                            </div>
+                            <h2 class="text-xl font-headlines font-semibold mb-3">
+                                الحرف التقليدية في فاس: فن يحكي التاريخ
+                            </h2>
+                            <div class="relative mb-4">
+                                <img src="https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Traditional crafts in Fez" class="w-full h-80 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-4 right-4 bg-warning text-white px-3 py-1 rounded-full text-sm font-medium">
+                                    الحرف التقليدية
+                                </div>
+                            </div>
+                            <p class="text-text-secondary mb-4 leading-relaxed">
+                                "التقطت هذه الصورة في أحد أزقة فاس العتيقة، حيث يعمل الحرفيون بنفس الطرق التي ورثوها عن أجدادهم. 
+                                كل ضربة مطرقة تحكي قصة، وكل قطعة تحمل روح الماضي..."
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-reverse space-x-6 text-sm text-text-secondary">
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                                        </svg>
+                                        <span>312</span>
+                                    </button>
+                                    <button class="flex items-center space-x-reverse space-x-2 hover:text-primary transition-smooth">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>67</span>
+                                    </button>
+                                    <span class="text-warning font-medium">🏆 مرشح للفوز</span>
+                                </div>
+                                <button class="text-primary hover:text-primary-700 font-medium text-sm">
+                                    صوّت للصورة ←
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Load More Button -->
+                    <div class="text-center">
+                        <button class="bg-surface hover:bg-primary hover:text-white text-text-primary px-8 py-3 rounded-lg font-medium transition-smooth border border-hairline">
+                            تحميل المزيد من القصص
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-8">
+                    <!-- Photo Contest Widget -->
+                    <div class="bg-gradient-to-br from-warning-50 to-warning-100 rounded-xl p-6">
+                        <div class="flex items-center mb-4">
+                            <svg class="w-6 h-6 text-warning ml-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z"/>
+                            </svg>
+                            <h3 class="text-lg font-headlines font-semibold text-text-primary">مسابقة التصوير الشهرية</h3>
+                        </div>
+                        <p class="text-sm text-text-secondary mb-4">
+                            شارك في مسابقة "الضيافة المحلية" واربح رحلة مجانية إلى وجهتك المفضلة
+                        </p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-text-secondary">المشاركات</span>
+                                <span class="font-medium">847 / 1000</span>
+                            </div>
+                            <div class="w-full bg-white rounded-full h-2">
+                                <div class="bg-warning h-2 rounded-full" style="width: 84.7%"></div>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <button class="bg-warning hover:bg-warning-600 text-white px-6 py-2 rounded-lg font-medium text-sm transition-smooth">
+                                شارك الآن
+                            </button>
+                            <p class="text-xs text-text-secondary mt-2">ينتهي في 12 يوماً</p>
+                        </div>
+                    </div>
+
+                    <!-- Ask a Local Feature -->
+                    <div class="bg-white rounded-xl shadow-subtle p-6">
+                        <div class="flex items-center mb-4">
+                            <svg class="w-6 h-6 text-secondary ml-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"/>
+                            </svg>
+                            <h3 class="text-lg font-headlines font-semibold text-text-primary">اسأل محلياً</h3>
+                        </div>
+                        <p class="text-sm text-text-secondary mb-4">
+                            تواصل مع السفراء الثقافيين المعتمدين للحصول على نصائح أصيلة
+                        </p>
+                        
+                        <!-- Featured Local Guides -->
+                        <div class="space-y-3 mb-4">
+                            <div class="flex items-center space-x-reverse space-x-3 p-3 bg-surface rounded-lg">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="Amina from Morocco" class="w-10 h-10 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c0763c5d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="flex-1">
+                                    <h4 class="font-medium text-sm">أمينة من المغرب</h4>
+                                    <p class="text-xs text-text-secondary">خبيرة في الثقافة الأمازيغية</p>
+                                </div>
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                            </div>
+                            <div class="flex items-center space-x-reverse space-x-3 p-3 bg-surface rounded-lg">
+                                <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="Hassan from Egypt" class="w-10 h-10 rounded-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="flex-1">
+                                    <h4 class="font-medium text-sm">حسن من مصر</h4>
+                                    <p class="text-xs text-text-secondary">مرشد تاريخي معتمد</p>
+                                </div>
+                                <div class="w-3 h-3 bg-success rounded-full"></div>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-secondary hover:bg-secondary-600 text-white py-2 rounded-lg font-medium text-sm transition-smooth">
+                            ابدأ محادثة
+                        </button>
+                    </div>
+
+                    <!-- Cultural Exchange Forums -->
+                    <div class="bg-white rounded-xl shadow-subtle p-6">
+                        <div class="flex items-center mb-4">
+                            <svg class="w-6 h-6 text-accent ml-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                            </svg>
+                            <h3 class="text-lg font-headlines font-semibold text-text-primary">منتديات التبادل الثقافي</h3>
+                        </div>
+                        
+                        <!-- Active Discussions -->
+                        <div class="space-y-4">
+                            <div class="border-r-4 border-primary pr-3">
+                                <h4 class="font-medium text-sm mb-1">آداب الضيافة في الخليج</h4>
+                                <p class="text-xs text-text-secondary mb-2">124 مشاركة • نشط الآن</p>
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <div class="flex -space-x-1">
+                                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=2" alt="User 1" class="w-6 h-6 rounded-full border-2 border-white object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c0763c5d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                        <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="User 2" class="w-6 h-6 rounded-full border-2 border-white object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    </div>
+                                    <span class="text-xs text-text-secondary">+15 آخرين</span>
+                                </div>
+                            </div>
+                            
+                            <div class="border-r-4 border-secondary pr-3">
+                                <h4 class="font-medium text-sm mb-1">تجارب الطعام الحلال في أوروبا</h4>
+                                <p class="text-xs text-text-secondary mb-2">89 مشاركة • منذ ساعة</p>
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <div class="flex -space-x-1">
+                                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&dpr=2" alt="User 3" class="w-6 h-6 rounded-full border-2 border-white object-cover" onerror="this.src='https://images.unsplash.com/photo-1494790108755-2616c0763c5d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    </div>
+                                    <span class="text-xs text-text-secondary">+8 آخرين</span>
+                                </div>
+                            </div>
+                            
+                            <div class="border-r-4 border-accent pr-3">
+                                <h4 class="font-medium text-sm mb-1">نصائح للسفر في رمضان</h4>
+                                <p class="text-xs text-text-secondary mb-2">67 مشاركة • منذ 3 ساعات</p>
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <div class="flex -space-x-1">
+                                        <img src="https://images.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg" alt="User 4" class="w-6 h-6 rounded-full border-2 border-white object-cover" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    </div>
+                                    <span class="text-xs text-text-secondary">+12 آخرين</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full mt-4 bg-accent hover:bg-accent-600 text-white py-2 rounded-lg font-medium text-sm transition-smooth">
+                            انضم للمناقشات
+                        </button>
+                    </div>
+
+                    <!-- Trending Topics -->
+                    <div class="bg-white rounded-xl shadow-subtle p-6">
+                        <h3 class="text-lg font-headlines font-semibold text-text-primary mb-4">المواضيع الرائجة</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-primary">#الحج_2025</span>
+                                <span class="text-xs text-text-secondary">2.3k منشور</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-primary">#رمضان_حول_العالم</span>
+                                <span class="text-xs text-text-secondary">1.8k منشور</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-primary">#الضيافة_العربية</span>
+                                <span class="text-xs text-text-secondary">1.2k منشور</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-primary">#السفر_العائلي</span>
+                                <span class="text-xs text-text-secondary">956 منشور</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-text-primary">#الحرف_التقليدية</span>
+                                <span class="text-xs text-text-secondary">743 منشور</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Guidelines -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-headlines font-bold text-text-primary mb-6">
+                إرشادات المجتمع
+            </h2>
+            <p class="text-lg text-text-secondary mb-8">
+                نحن نؤمن بقوة التبادل الثقافي الإيجابي والاحترام المتبادل
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-success-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-success" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">الأصالة</h3>
+                    <p class="text-sm text-text-secondary">شارك تجارب حقيقية وصادقة تعكس الثقافات المحلية</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">الاحترام</h3>
+                    <p class="text-sm text-text-secondary">احترم التقاليد المحلية والحساسيات الثقافية في جميع المشاركات</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-secondary-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">المساعدة</h3>
+                    <p class="text-sm text-text-secondary">ساعد المسافرين الآخرين بنصائح مفيدة ومعلومات دقيقة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center mb-6">
+                        <svg class="h-8 w-8 text-primary ml-3" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                            <circle cx="20" cy="20" r="3" fill="white"/>
+                        </svg>
+                        <span class="text-xl font-headlines font-bold">سواح</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">منصة تجارب السفر الثقافية الرائدة في المنطقة</p>
+                    <div class="flex space-x-reverse space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M20 10c0-5.523-4.477-10-10-10S0 4.477 0 10c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V10h2.54V7.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V10h2.773l-.443 2.89h-2.33v6.988C16.343 19.128 20 14.991 20 10z" clip-rule="evenodd"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M6.29 18.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0020 3.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.073 4.073 0 01.8 7.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 010 16.407a11.616 11.616 0 006.29 1.84"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="destination_discovery_hub.html" class="text-gray-300 hover:text-primary transition-smooth">الوجهات</a></li>
+                        <li><a href="trip_planning_suite.html" class="text-gray-300 hover:text-primary transition-smooth">خطط رحلتك</a></li>
+                        <li><a href="community_stories_hub.html" class="text-gray-300 hover:text-primary transition-smooth">قصص المسافرين</a></li>
+                        <li><a href="trust_support_center.html" class="text-gray-300 hover:text-primary transition-smooth">الدعم</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">خدماتنا</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">الحج والعمرة</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">السياحة الثقافية</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">رحلات العائلة</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">التأمين على السفر</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">تواصل معنا</h3>
+                    <div class="space-y-2 text-gray-300">
+                        <p class="flex items-center">
+                            <svg class="w-4 h-4 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            info@sawah.travel
+                        </p>
+                        <p class="flex items-center">
+                            <svg class="w-4 h-4 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            +966 11 123 4567
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2025 سواح. جميع الحقوق محفوظة.</p>
+                <div class="flex space-x-reverse space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary text-sm transition-smooth">سياسة الخصوصية</a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary text-sm transition-smooth">الشروط والأحكام</a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary text-sm transition-smooth">ملفات تعريف الارتباط</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay (Hidden by default) -->
+    <div class="fixed inset-0 z-50 hidden bg-black bg-opacity-50" id="mobile-menu-overlay">
+        <div class="fixed right-0 top-0 h-full w-80 bg-white shadow-prominent transform translate-x-full transition-transform duration-300" id="mobile-menu">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-8">
+                    <div class="flex items-center">
+                        <svg class="h-8 w-8 text-primary ml-3" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                            <circle cx="20" cy="20" r="3" fill="white"/>
+                        </svg>
+                        <span class="text-xl font-headlines font-bold text-primary">سواح</span>
+                    </div>
+                    <button id="close-mobile-menu" class="p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <nav class="space-y-4">
+                    <a href="homepage_travel_experience_platform.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">الرئيسية</a>
+                    <a href="destination_discovery_hub.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">الوجهات</a>
+                    <a href="trip_planning_suite.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">خطط رحلتك</a>
+                    <a href="community_stories_hub.html" class="block py-3 text-primary font-semibold border-b border-primary-200">مجتمع المسافرين</a>
+                    <a href="personal_travel_dashboard.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">لوحة التحكم</a>
+                    <a href="trust_support_center.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">الدعم</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <!-- Share Story Modal (Hidden by default) -->
+    <div class="fixed inset-0 z-50 hidden bg-black bg-opacity-50 flex items-center justify-center p-4" id="share-story-modal">
+        <div class="bg-white rounded-xl max-w-2xl w-full max-h-screen overflow-y-auto">
+            <div class="p-6 border-b border-hairline">
+                <div class="flex items-center justify-between">
+                    <h2 class="text-2xl font-headlines font-bold text-text-primary">شارك قصتك</h2>
+                    <button id="close-share-modal" class="p-2 hover:bg-surface rounded-lg transition-smooth">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="p-6">
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">عنوان القصة</label>
+                        <input type="text" class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="اكتب عنواناً جذاباً لقصتك" />
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">الفئة</label>
+                        <select class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent">
+                            <option>الرحلات المقدسة</option>
+                            <option>مغامرات العائلة</option>
+                            <option>الانغماس الثقافي</option>
+                            <option>الجواهر المخفية</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">الوجهة</label>
+                        <input type="text" class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="أين كانت رحلتك؟" />
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">قصتك</label>
+                        <textarea rows="8" class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="شارك تجربتك الثقافية، ما تعلمته، وكيف أثرت عليك..."></textarea>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-text-primary mb-2">الصور</label>
+                        <div class="border-2 border-dashed border-hairline rounded-lg p-8 text-center">
+                            <svg class="w-12 h-12 text-text-secondary mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                            </svg>
+                            <p class="text-text-secondary mb-2">اسحب الصور هنا أو انقر للاختيار</p>
+                            <p class="text-xs text-text-secondary">PNG, JPG حتى 10MB</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-reverse space-x-3">
+                        <input type="checkbox" id="cultural-guidelines" class="rounded border-hairline text-primary focus:ring-primary" />
+                        <label for="cultural-guidelines" class="text-sm text-text-secondary">
+                            أوافق على إرشادات المجتمع وأؤكد أن المحتوى يحترم الثقافات المحلية
+                        </label>
+                    </div>
+                    
+                    <div class="flex space-x-reverse space-x-4">
+                        <button type="submit" class="bg-primary hover:bg-primary-600 text-white px-8 py-3 rounded-lg font-cta font-semibold transition-smooth">
+                            نشر القصة
+                        </button>
+                        <button type="button" class="border border-hairline text-text-primary hover:bg-surface px-8 py-3 rounded-lg font-medium transition-smooth">
+                            حفظ كمسودة
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu functionality
+        const mobileMenuButton = document.querySelector('button[class*="md:hidden"]');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMobileMenu = document.getElementById('close-mobile-menu');
+
+        mobileMenuButton?.addEventListener('click', () => {
+            mobileMenuOverlay.classList.remove('hidden');
+            setTimeout(() => {
+                mobileMenu.classList.remove('translate-x-full');
+            }, 10);
+        });
+
+        closeMobileMenu?.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-x-full');
+            setTimeout(() => {
+                mobileMenuOverlay.classList.add('hidden');
+            }, 300);
+        });
+
+        mobileMenuOverlay?.addEventListener('click', (e) => {
+            if (e.target === mobileMenuOverlay) {
+                mobileMenu.classList.add('translate-x-full');
+                setTimeout(() => {
+                    mobileMenuOverlay.classList.add('hidden');
+                }, 300);
+            }
+        });
+
+        // Share story modal functionality
+        const shareStoryButtons = document.querySelectorAll('button:contains("شارك قصتك")');
+        const shareStoryModal = document.getElementById('share-story-modal');
+        const closeShareModal = document.getElementById('close-share-modal');
+
+        // Add event listeners to share story buttons
+        document.addEventListener('click', (e) => {
+            if (e.target.textContent?.includes('شارك قصتك')) {
+                shareStoryModal?.classList.remove('hidden');
+            }
+        });
+
+        closeShareModal?.addEventListener('click', () => {
+            shareStoryModal?.classList.add('hidden');
+        });
+
+        shareStoryModal?.addEventListener('click', (e) => {
+            if (e.target === shareStoryModal) {
+                shareStoryModal.classList.add('hidden');
+            }
+        });
+
+        // Category filter functionality
+        const categoryButtons = document.querySelectorAll('button[class*="rounded-full"]');
+        categoryButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active state from all buttons
+                categoryButtons.forEach(btn => {
+                    btn.classList.remove('bg-primary', 'text-white');
+                    btn.classList.add('bg-white', 'text-text-primary', 'hover:bg-accent', 'hover:text-white', 'border', 'border-hairline');
+                });
+                
+                // Add active state to clicked button
+                button.classList.remove('bg-white', 'text-text-primary', 'hover:bg-accent', 'hover:text-white', 'border', 'border-hairline');
+                button.classList.add('bg-primary', 'text-white');
+            });
+        });
+
+        // Like button functionality
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('button')?.querySelector('svg path[d*="3.172 5.172"]')) {
+                const button = e.target.closest('button');
+                const heartPath = button.querySelector('svg path');
+                const countSpan = button.querySelector('span');
+                
+                if (heartPath && countSpan) {
+                    const currentCount = parseInt(countSpan.textContent);
+                    const isLiked = button.classList.contains('text-error');
+                    
+                    if (isLiked) {
+                        button.classList.remove('text-error');
+                        button.classList.add('text-text-secondary');
+                        countSpan.textContent = currentCount - 1;
+                    } else {
+                        button.classList.remove('text-text-secondary');
+                        button.classList.add('text-error');
+                        countSpan.textContent = currentCount + 1;
+                    }
+                }
+            }
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set first category as active
+            const firstCategoryButton = document.querySelector('button[class*="rounded-full"]');
+            if (firstCategoryButton) {
+                firstCategoryButton.classList.add('bg-primary', 'text-white');
+                firstCategoryButton.classList.remove('bg-white', 'text-text-primary', 'border', 'border-hairline');
+            }
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

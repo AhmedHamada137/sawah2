@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم الشخصية - سواح | Personal Travel Dashboard</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsawahtrav5582back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-body">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-subtle sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                        <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                        <circle cx="20" cy="20" r="3" fill="white"/>
+                    </svg>
+                    <span class="mr-3 text-2xl font-headlines font-bold text-primary">سواح</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-reverse space-x-8">
+                    <a href="homepage_travel_experience_platform.html" class="text-text-secondary hover:text-primary transition-smooth">الرئيسية</a>
+                    <a href="destination_discovery_hub.html" class="text-text-secondary hover:text-primary transition-smooth">الوجهات</a>
+                    <a href="trip_planning_suite.html" class="text-text-secondary hover:text-primary transition-smooth">خطط رحلتك</a>
+                    <a href="community_stories_hub.html" class="text-text-secondary hover:text-primary transition-smooth">مجتمع المسافرين</a>
+                    <a href="personal_travel_dashboard.html" class="text-primary font-semibold">لوحة التحكم</a>
+                    <a href="trust_support_center.html" class="text-text-secondary hover:text-primary transition-smooth">الدعم</a>
+                </div>
+
+                <!-- User Profile & Language Toggle -->
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <div class="flex items-center space-x-reverse space-x-2">
+                       
+                        <span class="text-sm font-medium text-text-primary">سعود </span>
+                    </div>
+                    <select class="text-sm border-hairline rounded-md px-2 py-1">
+                        <option>AED</option>
+                        <option>SAR</option>
+                        <option>USD</option>
+                    </select>
+                    <button class="text-sm text-text-secondary hover:text-primary">EN</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Dashboard Header -->
+    <section class="bg-gradient-to-br from-primary-50 to-secondary-50 py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
+                <div>
+                    <h1 class="text-3xl md:text-4xl font-headlines font-bold text-text-primary mb-2">
+                        أهلاً وسهلاً، سعود
+                    </h1>
+                    <p class="text-lg text-text-secondary">مركز قيادة رحلاتك الثقافية</p>
+                </div>
+                
+                <!-- Quick Stats -->
+                <div class="flex flex-wrap gap-4">
+                    <div class="bg-white rounded-lg px-4 py-3 shadow-subtle">
+                        <div class="text-2xl font-bold text-primary">12</div>
+                        <div class="text-sm text-text-secondary">رحلة مكتملة</div>
+                    </div>
+                    <div class="bg-white rounded-lg px-4 py-3 shadow-subtle">
+                        <div class="text-2xl font-bold text-secondary">2,450</div>
+                        <div class="text-sm text-text-secondary">نقاط الولاء</div>
+                    </div>
+                    <div class="bg-white rounded-lg px-4 py-3 shadow-subtle">
+                        <div class="text-2xl font-bold text-accent">8</div>
+                        <div class="text-sm text-text-secondary">وجهات مفضلة</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer Time Widget -->
+    <section class="bg-accent-50 py-4 border-b border-accent-200">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between text-sm">
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <svg class="w-5 h-5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M10 2L13 8H19L14 12L16 18L10 14L4 18L6 12L1 8H7L10 2Z"/>
+                    </svg>
+                    <span class="text-accent font-medium">أوقات الصلاة - دبي (وجهتك القادمة)</span>
+                </div>
+                <div class="flex space-x-reverse space-x-6 text-text-secondary">
+                    <span>الفجر: 5:18</span>
+                    <span>الظهر: 12:25</span>
+                    <span>العصر: 3:52</span>
+                    <span>المغرب: 6:30</span>
+                    <span>العشاء: 8:00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Main Content -->
+            <div class="lg:col-span-2 space-y-8">
+                <!-- Upcoming Trips -->
+                <section class="bg-white rounded-xl shadow-subtle p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-2xl font-headlines font-semibold text-text-primary">رحلاتك القادمة</h2>
+                        <button class="text-primary hover:text-primary-700 font-medium">عرض الكل</button>
+                    </div>
+
+                    <!-- Active Trip Card -->
+                    <div class="bg-gradient-to-r from-primary-50 to-secondary-50 rounded-xl p-6 mb-6 border border-primary-200">
+                        <div class="flex flex-col md:flex-row gap-6">
+                            <div class="md:w-1/3">
+                                <img src="https://images.pixabay.com/photo/2020/02/06/20/01/dubai-4825573_1280.jpg" alt="Dubai Cultural Experience" class="w-full h-40 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                            </div>
+                            <div class="md:w-2/3">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="bg-success text-white px-3 py-1 rounded-full text-sm font-medium">مؤكدة</span>
+                                    <span class="text-sm text-text-secondary">15 - 22 أغسطس 2025</span>
+                                </div>
+                                <h3 class="text-xl font-headlines font-semibold mb-2">تجربة دبي الثقافية الأصيلة</h3>
+                                <p class="text-text-secondary mb-4">استكشاف التراث الإماراتي مع العائلات المحلية في دبي القديمة</p>
+                                
+                                <!-- Cultural Countdown -->
+                                <div class="bg-white rounded-lg p-4 mb-4">
+                                    <div class="text-center">
+                                        <div class="text-2xl font-bold text-primary mb-1" id="countdown-days">4</div>
+                                        <div class="text-sm text-text-secondary">أيام متبقية</div>
+                                    </div>
+                                </div>
+
+                                <!-- Cultural Preparation Checklist -->
+                                <div class="space-y-2">
+                                    <h4 class="font-semibold text-text-primary">قائمة التحضير الثقافي:</h4>
+                                    <div class="flex items-center space-x-reverse space-x-2">
+                                        <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                        </svg>
+                                        <span class="text-sm text-success">تعلم التحيات الأساسية بالعربية</span>
+                                    </div>
+                                    <div class="flex items-center space-x-reverse space-x-2">
+                                        <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                        </svg>
+                                        <span class="text-sm text-success">تحضير الملابس المحتشمة</span>
+                                    </div>
+                                    <div class="flex items-center space-x-reverse space-x-2">
+                                        <svg class="w-4 h-4 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"/>
+                                        </svg>
+                                        <span class="text-sm text-warning">قراءة دليل آداب الطعام الإماراتي</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-3 mt-4">
+                                    <button class="bg-primary hover:bg-primary-600 text-white px-4 py-2 rounded-lg font-medium transition-smooth">
+                                        عرض التفاصيل
+                                    </button>
+                                    <button class="border border-primary text-primary hover:bg-primary-50 px-4 py-2 rounded-lg font-medium transition-smooth">
+                                        تحميل الدليل
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Next Trip Preview -->
+                    <div class="border border-hairline rounded-xl p-4">
+                        <div class="flex items-center gap-4">
+                            <img src="https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg?auto=compress&cs=tinysrgb&w=200&h=120&fit=crop" alt="Morocco Experience" class="w-20 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=200&h=120&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                            <div class="flex-1">
+                                <h4 class="font-semibold text-text-primary">رحلة المغرب الثقافية</h4>
+                                <p class="text-sm text-text-secondary">15 سبتمبر - 25 سبتمبر 2025</p>
+                            </div>
+                            <span class="bg-warning-100 text-warning-800 px-3 py-1 rounded-full text-sm">قيد المراجعة</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Travel History -->
+                <section class="bg-white rounded-xl shadow-subtle p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-2xl font-headlines font-semibold text-text-primary">تاريخ رحلاتك</h2>
+                        <button class="text-primary hover:text-primary-700 font-medium">عرض الكل</button>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Completed Trip 1 -->
+                        <div class="border border-hairline rounded-xl p-4 hover:shadow-subtle transition-considered">
+                            <div class="relative mb-4">
+                                <img src="https://images.pixabay.com/photo/2019/08/12/16/32/kaaba-4400747_1280.jpg" alt="Hajj Experience" class="w-full h-32 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                                    مكتملة
+                                </div>
+                            </div>
+                            <h4 class="font-semibold text-text-primary mb-2">رحلة الحج المباركة</h4>
+                            <p class="text-sm text-text-secondary mb-3">يوليو 2025 - تجربة روحانية عميقة</p>
+                            
+                            <!-- Cultural Insights Learned -->
+                            <div class="bg-accent-50 rounded-lg p-3 mb-3">
+                                <h5 class="text-sm font-semibold text-accent mb-2">الرؤى الثقافية المكتسبة:</h5>
+                                <ul class="text-xs text-text-secondary space-y-1">
+                                    <li>• أهمية الصبر والتواضع في الحج</li>
+                                    <li>• التنوع الثقافي في الأمة الإسلامية</li>
+                                    <li>• تقاليد الضيافة السعودية</li>
+                                </ul>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <div class="flex">
+                                        {[...Array(5)].map((_, i) => (
+                                            <svg key="{i}" class="w-4 h-4 text-warning fill-current">
+                                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                            </svg>
+                                        ))}
+                                    </div>
+                                    <span class="text-xs text-text-secondary">تقييمك</span>
+                                </div>
+                                <button class="text-primary hover:text-primary-700 text-sm font-medium">عرض الذكريات</button>
+                            </div>
+                        </div>
+
+                        <!-- Completed Trip 2 -->
+                        <div class="border border-hairline rounded-xl p-4 hover:shadow-subtle transition-considered">
+                            <div class="relative mb-4">
+                                <img src="https://images.pexels.com/photos/8969226/pexels-photo-8969226.jpeg?auto=compress&cs=tinysrgb&w=400&h=200&fit=crop" alt="Istanbul Experience" class="w-full h-32 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-2 right-2 bg-success text-white px-2 py-1 rounded-full text-xs">
+                                    مكتملة
+                                </div>
+                            </div>
+                            <h4 class="font-semibold text-text-primary mb-2">إسطنبول التاريخية</h4>
+                            <p class="text-sm text-text-secondary mb-3">مايو 2025 - جسر بين الثقافات</p>
+                            
+                            <!-- Cultural Insights Learned -->
+                            <div class="bg-secondary-50 rounded-lg p-3 mb-3">
+                                <h5 class="text-sm font-semibold text-secondary mb-2">الرؤى الثقافية المكتسبة:</h5>
+                                <ul class="text-xs text-text-secondary space-y-1">
+                                    <li>• تاريخ الخلافة العثمانية</li>
+                                    <li>• فن العمارة الإسلامية البيزنطية</li>
+                                    <li>• تقاليد الشاي التركي</li>
+                                </ul>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <div class="flex">
+                                        {[...Array(5)].map((_, i) => (
+                                            <svg key="{i}" class="w-4 h-4 text-warning fill-current">
+                                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                            </svg>
+                                        ))}
+                                    </div>
+                                    <span class="text-xs text-text-secondary">تقييمك</span>
+                                </div>
+                                <button class="text-primary hover:text-primary-700 text-sm font-medium">عرض الذكريات</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommendations Based on History -->
+                    <div class="mt-6 bg-primary-50 rounded-lg p-4">
+                        <h4 class="font-semibold text-primary mb-3">تجارب مقترحة بناءً على رحلاتك السابقة:</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-white rounded-lg p-3 text-center">
+                                <img src="https://images.pixabay.com/photo/2020/01/09/01/00/petra-4751274_1280.jpg" alt="Jordan Recommendation" class="w-full h-20 object-cover rounded-lg mb-2" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <h5 class="text-sm font-semibold text-text-primary">الأردن التاريخي</h5>
+                                <p class="text-xs text-text-secondary">مشابه لتجربتك في إسطنبول</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-3 text-center">
+                                <img src="https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg?auto=compress&cs=tinysrgb&w=400&h=200&fit=crop" alt="Andalusia Recommendation" class="w-full h-20 object-cover rounded-lg mb-2" onerror="this.src='https://images.unsplash.com/photo-1539037116277-4db20889f2d4?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <h5 class="text-sm font-semibold text-text-primary">الأندلس الإسلامية</h5>
+                                <p class="text-xs text-text-secondary">تراث إسلامي في أوروبا</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-3 text-center">
+                                <img src="https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=400&h=200&fit=crop" alt="Egypt Recommendation" class="w-full h-20 object-cover rounded-lg mb-2" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <h5 class="text-sm font-semibold text-text-primary">مصر الإسلامية</h5>
+                                <p class="text-xs text-text-secondary">حضارة عريقة ومساجد تاريخية</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Wishlist System -->
+                <section class="bg-white rounded-xl shadow-subtle p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-2xl font-headlines font-semibold text-text-primary">قائمة أمنياتك</h2>
+                        <div class="flex items-center space-x-reverse space-x-4">
+                            <select class="text-sm border-hairline rounded-md px-3 py-2">
+                                <option>جميع الفئات</option>
+                                <option>التراث الإسلامي</option>
+                                <option>الطبخ المحلي</option>
+                                <option>الفنون التقليدية</option>
+                            </select>
+                            <button class="text-primary hover:text-primary-700 font-medium">إدارة القوائم</button>
+                        </div>
+                    </div>
+
+                    <!-- Wishlist Categories -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Cultural Themes Category -->
+                        <div class="border border-hairline rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="font-semibold text-text-primary">التراث الإسلامي</h3>
+                                <span class="bg-accent-100 text-accent-800 px-2 py-1 rounded-full text-xs">5 تجارب</span>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-3">
+                                    <img src="https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg?auto=compress&cs=tinysrgb&w=60&h=60&fit=crop" alt="Alhambra" class="w-12 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539037116277-4db20889f2d4?q=80&w=60&h=60&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h4 class="text-sm font-semibold text-text-primary">قصر الحمراء</h4>
+                                        <p class="text-xs text-text-secondary">غرناطة، إسبانيا</p>
+                                        <p class="text-xs text-primary">من 2,800 د.إ</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center gap-3">
+                                    <img src="https://images.pixabay.com/photo/2020/01/09/01/00/petra-4751274_1280.jpg" alt="Petra" class="w-12 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=60&h=60&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h4 class="text-sm font-semibold text-text-primary">البتراء الوردية</h4>
+                                        <p class="text-xs text-text-secondary">الأردن</p>
+                                        <p class="text-xs text-primary">من 1,950 د.إ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="w-full mt-4 text-primary hover:text-primary-700 text-sm font-medium border border-primary rounded-lg py-2 hover:bg-primary-50 transition-smooth">
+                                عرض جميع التجارب (5)
+                            </button>
+                        </div>
+
+                        <!-- Budget Range Category -->
+                        <div class="border border-hairline rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="font-semibold text-text-primary">الميزانية المتوسطة</h3>
+                                <span class="bg-secondary-100 text-secondary-800 px-2 py-1 rounded-full text-xs">3 تجارب</span>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-3">
+                                    <img src="https://images.pexels.com/photos/3889742/pexels-photo-3889742.jpeg?auto=compress&cs=tinysrgb&w=60&h=60&fit=crop" alt="Morocco" class="w-12 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=60&h=60&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h4 class="text-sm font-semibold text-text-primary">أسواق مراكش</h4>
+                                        <p class="text-xs text-text-secondary">المغرب</p>
+                                        <p class="text-xs text-primary">من 3,500 د.إ</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center gap-3">
+                                    <img src="https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=60&h=60&fit=crop" alt="Cairo" class="w-12 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=60&h=60&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h4 class="text-sm font-semibold text-text-primary">القاهرة الإسلامية</h4>
+                                        <p class="text-xs text-text-secondary">مصر</p>
+                                        <p class="text-xs text-primary">من 2,200 د.إ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="w-full mt-4 text-primary hover:text-primary-700 text-sm font-medium border border-primary rounded-lg py-2 hover:bg-primary-50 transition-smooth">
+                                عرض جميع التجارب (3)
+                            </button>
+                        </div>
+
+                        <!-- Travel Timeframes Category -->
+                        <div class="border border-hairline rounded-xl p-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="font-semibold text-text-primary">رحلات الشتاء</h3>
+                                <span class="bg-primary-100 text-primary-800 px-2 py-1 rounded-full text-xs">4 تجارب</span>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-3">
+                                    <img src="https://images.pixabay.com/photo/2019/08/12/16/32/kaaba-4400747_1280.jpg" alt="Umrah Winter" class="w-12 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=60&h=60&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h4 class="text-sm font-semibold text-text-primary">عمرة الشتاء</h4>
+                                        <p class="text-xs text-text-secondary">السعودية</p>
+                                        <p class="text-xs text-primary">من 4,500 د.إ</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center gap-3">
+                                    <img src="https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg?auto=compress&cs=tinysrgb&w=60&h=60&fit=crop" alt="Andalusia Winter" class="w-12 h-12 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1539037116277-4db20889f2d4?q=80&w=60&h=60&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <div class="flex-1">
+                                        <h4 class="text-sm font-semibold text-text-primary">الأندلس الدافئة</h4>
+                                        <p class="text-xs text-text-secondary">إسبانيا</p>
+                                        <p class="text-xs text-primary">من 3,800 د.إ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="w-full mt-4 text-primary hover:text-primary-700 text-sm font-medium border border-primary rounded-lg py-2 hover:bg-primary-50 transition-smooth">
+                                عرض جميع التجارب (4)
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="space-y-6">
+                <!-- Loyalty Program -->
+                <section class="bg-gradient-to-br from-secondary-50 to-primary-50 rounded-xl p-6">
+                    <div class="text-center mb-6">
+                        <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 shadow-subtle">
+                            <svg class="w-8 h-8 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-headlines font-semibold text-text-primary mb-2">برنامج الولاء الثقافي</h3>
+                        <div class="text-3xl font-bold text-secondary mb-1">2,450</div>
+                        <p class="text-sm text-text-secondary">نقطة متاحة</p>
+                    </div>
+
+                    <!-- Progress to Next Level -->
+                    <div class="mb-6">
+                        <div class="flex justify-between text-sm mb-2">
+                            <span class="text-text-secondary">مستكشف ثقافي</span>
+                            <span class="text-text-secondary">550 نقطة للمستوى التالي</span>
+                        </div>
+                        <div class="w-full bg-white rounded-full h-2">
+                            <div class="bg-secondary h-2 rounded-full" style="width: 82%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Points Earning Activities -->
+                    <div class="space-y-3 mb-6">
+                        <h4 class="font-semibold text-text-primary text-sm">اكسب نقاط إضافية:</h4>
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-text-secondary">كتابة تقييم أصيل</span>
+                                <span class="text-secondary font-medium">+50 نقطة</span>
+                            </div>
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-text-secondary">رفع صور ثقافية</span>
+                                <span class="text-secondary font-medium">+25 نقطة</span>
+                            </div>
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-text-secondary">مشاركة في المجتمع</span>
+                                <span class="text-secondary font-medium">+15 نقطة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Redeem Options -->
+                    <div class="space-y-2">
+                        <button class="w-full bg-secondary hover:bg-secondary-600 text-white py-2 rounded-lg font-medium transition-smooth">
+                            استبدال النقاط
+                        </button>
+                        <p class="text-xs text-text-secondary text-center">
+                            1000 نقطة = جلسة مع مرشد محلي مجاناً
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Notification Center -->
+                <section class="bg-white rounded-xl shadow-subtle p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-headlines font-semibold text-text-primary">التنبيهات الثقافية</h3>
+                        <div class="bg-accent text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">
+                            3
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Cultural Event Notification -->
+                        <div class="flex items-start gap-3 p-3 bg-accent-50 rounded-lg">
+                            <svg class="w-5 h-5 text-accent mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zM4 9h12v8H4V9z"/>
+                            </svg>
+                            <div class="flex-1">
+                                <h4 class="text-sm font-semibold text-text-primary">مهرجان دبي الثقافي</h4>
+                                <p class="text-xs text-text-secondary">يبدأ خلال رحلتك القادمة - 18 أغسطس</p>
+                                <button class="text-xs text-accent hover:text-accent-700 font-medium mt-1">عرض التفاصيل</button>
+                            </div>
+                        </div>
+
+                        <!-- Prayer Time Update -->
+                        <div class="flex items-start gap-3 p-3 bg-primary-50 rounded-lg">
+                            <svg class="w-5 h-5 text-primary mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M10 2L13 8H19L14 12L16 18L10 14L4 18L6 12L1 8H7L10 2Z"/>
+                            </svg>
+                            <div class="flex-1">
+                                <h4 class="text-sm font-semibold text-text-primary">تحديث أوقات الصلاة</h4>
+                                <p class="text-xs text-text-secondary">أوقات الصلاة في دبي محدثة للأسبوع القادم</p>
+                                <button class="text-xs text-primary hover:text-primary-700 font-medium mt-1">عرض الأوقات</button>
+                            </div>
+                        </div>
+
+                        <!-- Cultural Etiquette Reminder -->
+                        <div class="flex items-start gap-3 p-3 bg-secondary-50 rounded-lg">
+                            <svg class="w-5 h-5 text-secondary mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"/>
+                            </svg>
+                            <div class="flex-1">
+                                <h4 class="text-sm font-semibold text-text-primary">تذكير آداب ثقافية</h4>
+                                <p class="text-xs text-text-secondary">نصائح مهمة للتفاعل مع العائلات المحلية</p>
+                                <button class="text-xs text-secondary hover:text-secondary-700 font-medium mt-1">قراءة الدليل</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="w-full mt-4 text-primary hover:text-primary-700 text-sm font-medium">
+                        عرض جميع التنبيهات
+                    </button>
+                </section>
+
+                <!-- Islamic Calendar Integration -->
+                <section class="bg-white rounded-xl shadow-subtle p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-headlines font-semibold text-text-primary">التقويم الإسلامي</h3>
+                        <button class="text-primary hover:text-primary-700 text-sm font-medium">التقويم الكامل</button>
+                    </div>
+
+                    <!-- Current Islamic Date -->
+                    <div class="text-center mb-4 p-3 bg-accent-50 rounded-lg">
+                        <div class="text-lg font-bold text-accent">5 صفر 1447</div>
+                        <div class="text-sm text-text-secondary">11 أغسطس 2025</div>
+                    </div>
+
+                    <!-- Upcoming Religious Observances -->
+                    <div class="space-y-3">
+                        <h4 class="font-semibold text-text-primary text-sm">المناسبات الدينية القادمة:</h4>
+                        
+                        <div class="flex items-center justify-between p-2 bg-surface rounded-lg">
+                            <div>
+                                <div class="text-sm font-semibold text-text-primary">ليلة الإسراء والمعراج</div>
+                                <div class="text-xs text-text-secondary">27 رجب - 2 فبراير 2026</div>
+                            </div>
+                            <div class="text-xs text-accent font-medium">بعد 175 يوم</div>
+                        </div>
+
+                        <div class="flex items-center justify-between p-2 bg-surface rounded-lg">
+                            <div>
+                                <div class="text-sm font-semibold text-text-primary">بداية شعبان</div>
+                                <div class="text-xs text-text-secondary">1 شعبان - 28 فبراير 2026</div>
+                            </div>
+                            <div class="text-xs text-accent font-medium">بعد 201 يوم</div>
+                        </div>
+                    </div>
+
+                    <!-- Travel Planning Note -->
+                    <div class="mt-4 p-3 bg-warning-50 rounded-lg">
+                        <div class="flex items-start gap-2">
+                            <svg class="w-4 h-4 text-warning mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"/>
+                            </svg>
+                            <div>
+                                <div class="text-xs font-semibold text-warning-800">ملاحظة للسفر</div>
+                                <div class="text-xs text-warning-700">خطط رحلاتك مع مراعاة المناسبات الدينية</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Personal Cultural Profile -->
+                <section class="bg-white rounded-xl shadow-subtle p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-lg font-headlines font-semibold text-text-primary">ملفك الثقافي</h3>
+                        <button class="text-primary hover:text-primary-700 text-sm font-medium">تحديث</button>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Cultural Interests -->
+                        <div>
+                            <h4 class="text-sm font-semibold text-text-primary mb-2">الاهتمامات الثقافية:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-accent-100 text-accent-800 px-2 py-1 rounded-full text-xs">التاريخ الإسلامي</span>
+                                <span class="bg-primary-100 text-primary-800 px-2 py-1 rounded-full text-xs">الطبخ التقليدي</span>
+                                <span class="bg-secondary-100 text-secondary-800 px-2 py-1 rounded-full text-xs">العمارة القديمة</span>
+                            </div>
+                        </div>
+
+                        <!-- Dietary Requirements -->
+                        <div>
+                            <h4 class="text-sm font-semibold text-text-primary mb-2">المتطلبات الغذائية:</h4>
+                            <div class="flex items-center space-x-reverse space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                </svg>
+                                <span class="text-sm text-success">طعام حلال مؤكد</span>
+                            </div>
+                            <div class="flex items-center space-x-reverse space-x-2 mt-1">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/>
+                                </svg>
+                                <span class="text-sm text-success">لا يوجد حساسية غذائية</span>
+                            </div>
+                        </div>
+
+                        <!-- Accommodation Preferences -->
+                        <div>
+                            <h4 class="text-sm font-semibold text-text-primary mb-2">تفضيلات الإقامة:</h4>
+                            <div class="space-y-1">
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M10 2L13 8H19L14 12L16 18L10 14L4 18L6 12L1 8H7L10 2Z"/>
+                                    </svg>
+                                    <span class="text-sm text-text-secondary">مرافق الصلاة متاحة</span>
+                                </div>
+                                <div class="flex items-center space-x-reverse space-x-2">
+                                    <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z"/>
+                                    </svg>
+                                    <span class="text-sm text-text-secondary">مناسب للعائلات</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cultural Immersion Level -->
+                        <div>
+                            <h4 class="text-sm font-semibold text-text-primary mb-2">مستوى الانغماس الثقافي:</h4>
+                            <div class="flex items-center space-x-reverse space-x-2">
+                                <div class="flex-1 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-accent h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                                <span class="text-sm text-accent font-medium">عالي</span>
+                            </div>
+                            <p class="text-xs text-text-secondary mt-1">مهتمة بالتجارب الأصيلة والتفاعل العميق مع الثقافات المحلية</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16 mt-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center mb-6">
+                        <svg class="h-8 w-8 text-primary ml-3" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                            <circle cx="20" cy="20" r="3" fill="white"/>
+                        </svg>
+                        <span class="text-xl font-headlines font-bold">سواح</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">منصة تجارب السفر الثقافية الرائدة في المنطقة</p>
+                    <div class="flex space-x-reverse space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M20 10c0-5.523-4.477-10-10-10S0 4.477 0 10c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V10h2.54V7.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V10h2.773l-.443 2.89h-2.33v6.988C16.343 19.128 20 14.991 20 10z" clip-rule="evenodd"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M6.29 18.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0020 3.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.073 4.073 0 01.8 7.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 010 16.407a11.616 11.616 0 006.29 1.84"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="destination_discovery_hub.html" class="text-gray-300 hover:text-primary transition-smooth">الوجهات</a></li>
+                        <li><a href="trip_planning_suite.html" class="text-gray-300 hover:text-primary transition-smooth">خطط رحلتك</a></li>
+                        <li><a href="community_stories_hub.html" class="text-gray-300 hover:text-primary transition-smooth">قصص المسافرين</a></li>
+                        <li><a href="trust_support_center.html" class="text-gray-300 hover:text-primary transition-smooth">الدعم</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">خدماتنا</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">الحج والعمرة</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">السياحة الثقافية</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">رحلات العائلة</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-primary transition-smooth">التأمين على السفر</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">تواصل معنا</h3>
+                    <div class="space-y-2 text-gray-300">
+                        <p class="flex items-center">
+                            <svg class="w-4 h-4 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            info@sawah.travel
+                        </p>
+                        <p class="flex items-center">
+                            <svg class="w-4 h-4 ml-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            +966 11 123 4567
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2025 سواح. جميع الحقوق محفوظة.</p>
+                <div class="flex space-x-reverse space-x-6 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary text-sm transition-smooth">سياسة الخصوصية</a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary text-sm transition-smooth">الشروط والأحكام</a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary text-sm transition-smooth">ملفات تعريف الارتباط</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay (Hidden by default) -->
+    <div class="fixed inset-0 z-50 hidden bg-black bg-opacity-50" id="mobile-menu-overlay">
+        <div class="fixed right-0 top-0 h-full w-80 bg-white shadow-prominent transform translate-x-full transition-transform duration-300" id="mobile-menu">
+            <div class="p-6">
+                <div class="flex items-center justify-between mb-8">
+                    <div class="flex items-center">
+                        <svg class="h-8 w-8 text-primary ml-3" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                            <circle cx="20" cy="20" r="3" fill="white"/>
+                        </svg>
+                        <span class="text-xl font-headlines font-bold text-primary">سواح</span>
+                    </div>
+                    <button id="close-mobile-menu" class="p-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <nav class="space-y-4">
+                    <a href="homepage_travel_experience_platform.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">الرئيسية</a>
+                    <a href="destination_discovery_hub.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">الوجهات</a>
+                    <a href="trip_planning_suite.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">خطط رحلتك</a>
+                    <a href="community_stories_hub.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">مجتمع المسافرين</a>
+                    <a href="personal_travel_dashboard.html" class="block py-3 text-primary font-semibold border-b border-primary-200">لوحة التحكم</a>
+                    <a href="trust_support_center.html" class="block py-3 text-text-secondary hover:text-primary transition-smooth">الدعم</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu functionality
+        const mobileMenuButton = document.querySelector('button[class*="md:hidden"]');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMobileMenu = document.getElementById('close-mobile-menu');
+
+        mobileMenuButton?.addEventListener('click', () => {
+            mobileMenuOverlay.classList.remove('hidden');
+            setTimeout(() => {
+                mobileMenu.classList.remove('translate-x-full');
+            }, 10);
+        });
+
+        closeMobileMenu?.addEventListener('click', () => {
+            mobileMenu.classList.add('translate-x-full');
+            setTimeout(() => {
+                mobileMenuOverlay.classList.add('hidden');
+            }, 300);
+        });
+
+        mobileMenuOverlay?.addEventListener('click', (e) => {
+            if (e.target === mobileMenuOverlay) {
+                mobileMenu.classList.add('translate-x-full');
+                setTimeout(() => {
+                    mobileMenuOverlay.classList.add('hidden');
+                }, 300);
+            }
+        });
+
+        // Cultural countdown timer
+        function updateCountdown() {
+            const tripDate = new Date('2025-08-15');
+            const now = new Date();
+            const timeDiff = tripDate.getTime() - now.getTime();
+            const daysDiff = Math.ceil(timeDiff / (1000 * 3600 * 24));
+            
+            const countdownElement = document.getElementById('countdown-days');
+            if (countdownElement) {
+                countdownElement.textContent = Math.max(0, daysDiff);
+            }
+        }
+
+        // Update prayer times (mock functionality)
+        function updatePrayerTimes() {
+            // This would typically fetch real prayer times from an API
+            console.log('Prayer times updated for Dubai');
+        }
+
+        // Initialize dashboard
+        document.addEventListener('DOMContentLoaded', () => {
+            updateCountdown();
+            updatePrayerTimes();
+            
+            // Update countdown every hour
+            setInterval(updateCountdown, 3600000);
+        });
+
+        // Loyalty points animation
+        function animatePoints() {
+            const pointsElement = document.querySelector('.text-3xl.font-bold.text-secondary');
+            if (pointsElement) {
+                let currentPoints = 2450;
+                let targetPoints = 2450;
+                
+                // Simulate earning points
+                setTimeout(() => {
+                    targetPoints = 2475; // +25 points for photo upload
+                    animateNumber(pointsElement, currentPoints, targetPoints, 1000);
+                }, 3000);
+            }
+        }
+
+        function animateNumber(element, start, end, duration) {
+            const startTime = performance.now();
+            const difference = end - start;
+            
+            function updateNumber(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const current = Math.floor(start + (difference * progress));
+                
+                element.textContent = current.toLocaleString();
+                
+                if (progress < 1) {
+                    requestAnimationFrame(updateNumber);
+                }
+            }
+            
+            requestAnimationFrame(updateNumber);
+        }
+
+        // Initialize animations
+        setTimeout(animatePoints, 2000);
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

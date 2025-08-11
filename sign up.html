@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إنشاء حساب - سواح | Sawah Travel Signup</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsawahtrav5582back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-body">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-subtle sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="homepage_travel_experience_platform.html" class="flex items-center">
+                        <svg class="h-10 w-10 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                            <circle cx="20" cy="20" r="3" fill="white"/>
+                        </svg>
+                        <span class="mr-3 text-2xl font-headlines font-bold text-primary">سواح</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-reverse space-x-8">
+                    <a href="homepage_travel_experience_platform.html" class="text-text-secondary hover:text-primary transition-smooth">الرئيسية</a>
+                    <a href="destination_discovery_hub.html" class="text-text-secondary hover:text-primary transition-smooth">الوجهات</a>
+                    <a href="trip_planning_suite.html" class="text-text-secondary hover:text-primary transition-smooth">خطط رحلتك</a>
+                    <a href="community_stories_hub.html" class="text-text-secondary hover:text-primary transition-smooth">مجتمع المسافرين</a>
+                </div>
+
+                <!-- Language & Currency Toggle -->
+                <div class="flex items-center space-x-reverse space-x-4">
+                    <select class="text-sm border-hairline rounded-md px-2 py-1">
+                        <option>AED</option>
+                        <option>SAR</option>
+                        <option>USD</option>
+                    </select>
+                    <button class="text-sm text-text-secondary hover:text-primary">EN</button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Signup Section -->
+    <section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 to-secondary-50 py-12">
+        <div class="max-w-md w-full mx-4">
+            <!-- Signup Card -->
+            <div class="bg-white rounded-2xl shadow-prominent p-8">
+                <!-- Logo and Title -->
+                <div class="text-center mb-8">
+                    <div class="flex items-center justify-center mb-4">
+                        <svg class="h-12 w-12 text-primary" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2L25 12H35L27 18L30 28L20 22L10 28L13 18L5 12H15L20 2Z"/>
+                            <circle cx="20" cy="20" r="3" fill="white"/>
+                        </svg>
+                    </div>
+                    <h1 class="text-3xl font-headlines font-bold text-text-primary mb-2">إنشاء حساب جديد</h1>
+                    <p class="text-text-secondary">املأ التفاصيل أدناه لإنشاء حسابك</p>
+                </div>
+
+                <!-- Signup Form -->
+                <form id="signupForm" class="space-y-6">
+                    <!-- Name -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-text-primary mb-2">الاسم الكامل</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            required
+                            class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth"
+                            placeholder="أدخل اسمك الكامل"
+                        />
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-text-primary mb-2">البريد الإلكتروني</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required
+                            class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth"
+                            placeholder="أدخل بريدك الإلكتروني"
+                        />
+                    </div>
+
+                    <!-- Password -->
+                    <div>
+                        <label for="password" class="block text-sm font-medium text-text-primary mb-2">كلمة المرور</label>
+                        <div class="relative">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                required
+                                class="w-full border-hairline rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-smooth"
+                                placeholder="أدخل كلمة المرور"
+                            />
+                            <button type="button" id="togglePassword" class="absolute left-3 top-1/2 transform -translate-y-1/2 text-text-secondary hover:text-primary">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button 
+                        type="submit" 
+                        class="w-full bg-primary hover:bg-primary-600 text-white py-3 rounded-lg font-cta font-semibold text-lg transition-smooth shadow-subtle"
+                    >
+                        إنشاء حساب
+                    </button>
+                </form>
+
+                <!-- Sign In Link -->
+                <div class="mt-8 text-center">
+                    <p class="text-text-secondary">
+                        لديك حساب بالفعل؟ 
+                        <a href="login.html" class="text-primary hover:text-primary-700 font-medium">تسجيل الدخول</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Trust Indicators -->
+            <div class="mt-8 text-center">
+                <div class="flex items-center justify-center space-x-reverse space-x-6 text-sm text-text-secondary">
+                    <div class="flex items-center space-x-reverse space-x-2">
+                        <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/>
+                        </svg>
+                        <span>آمن ومحمي</span>
+                    </div>
+                    <div class="flex items-center space-x-reverse space-x-2">
+                        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span>معتمد رسمياً</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Form validation and submission
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            // Basic validation
+            if (!name || !email || !password) {
+                alert('يرجى ملء جميع الحقول المطلوبة');
+                return;
+            }
+            
+            // Here you would typically send data to your backend
+            console.log('Signup attempt:', { name, email, password });
+            
+            // For demo purposes, show success message
+            alert('تم إنشاء الحساب بنجاح!');
+            
+            // Redirect to login or dashboard
+            window.location.href = 'login.html';
+        });
+
+        // Password toggle functionality
+        document.getElementById('togglePassword').addEventListener('click', function() {
+            const passwordInput = document.getElementById('password');
+            const isPassword = passwordInput.type === 'password';
+            
+            passwordInput.type = isPassword ? 'text' : 'password';
+            
+            // Update icon (you could swap between eye and eye-slash icons)
+            this.querySelector('svg path:nth-child(2)').style.display = isPassword ? 'none' : 'block';
+        });
+
+        // Mobile menu functionality (if needed)
+        const mobileMenuButton = document.querySelector('button[class*="md:hidden"]');
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', () => {
+                // Add mobile menu functionality if needed
+                console.log('Mobile menu clicked');
+            });
+        }
+    </script>
+</body>
+</html>

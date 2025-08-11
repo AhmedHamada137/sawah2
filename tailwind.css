@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors - Desert Gold */
+  --color-primary: #C9A961; /* desert-gold */
+  --color-primary-50: #FBF8F0; /* desert-gold-50 */
+  --color-primary-100: #F5EDDA; /* desert-gold-100 */
+  --color-primary-200: #EEDBB5; /* desert-gold-200 */
+  --color-primary-300: #E6C890; /* desert-gold-300 */
+  --color-primary-400: #DEB66B; /* desert-gold-400 */
+  --color-primary-500: #C9A961; /* desert-gold-500 */
+  --color-primary-600: #B8984E; /* desert-gold-600 */
+  --color-primary-700: #A6873B; /* desert-gold-700 */
+  --color-primary-800: #947628; /* desert-gold-800 */
+  --color-primary-900: #826515; /* desert-gold-900 */
+
+  /* Secondary Colors - Ocean Blue */
+  --color-secondary: #2E86AB; /* ocean-blue */
+  --color-secondary-50: #F0F7FB; /* ocean-blue-50 */
+  --color-secondary-100: #E1EFF7; /* ocean-blue-100 */
+  --color-secondary-200: #C3DFEF; /* ocean-blue-200 */
+  --color-secondary-300: #A5CFE7; /* ocean-blue-300 */
+  --color-secondary-400: #87BFDF; /* ocean-blue-400 */
+  --color-secondary-500: #2E86AB; /* ocean-blue-500 */
+  --color-secondary-600: #29789A; /* ocean-blue-600 */
+  --color-secondary-700: #246A89; /* ocean-blue-700 */
+  --color-secondary-800: #1F5C78; /* ocean-blue-800 */
+  --color-secondary-900: #1A4E67; /* ocean-blue-900 */
+
+  /* Accent Colors - Cultural Burgundy */
+  --color-accent: #8B1538; /* cultural-burgundy */
+  --color-accent-50: #F7F0F2; /* cultural-burgundy-50 */
+  --color-accent-100: #EFE1E5; /* cultural-burgundy-100 */
+  --color-accent-200: #DFC3CB; /* cultural-burgundy-200 */
+  --color-accent-300: #CFA5B1; /* cultural-burgundy-300 */
+  --color-accent-400: #BF8797; /* cultural-burgundy-400 */
+  --color-accent-500: #8B1538; /* cultural-burgundy-500 */
+  --color-accent-600: #7D1332; /* cultural-burgundy-600 */
+  --color-accent-700: #6F112C; /* cultural-burgundy-700 */
+  --color-accent-800: #610F26; /* cultural-burgundy-800 */
+  --color-accent-900: #530D20; /* cultural-burgundy-900 */
+
+  /* Background Colors */
+  --color-background: #FEFEFE; /* pure-canvas */
+  --color-surface: #F4E4BC; /* warm-sand */
+
+  /* Text Colors */
+  --color-text-primary: #2C2C2C; /* rich-charcoal */
+  --color-text-secondary: #6B6B6B; /* clear-hierarchy */
+
+  /* Status Colors */
+  --color-success: #4A7C59; /* natural-green */
+  --color-success-50: #F2F7F4; /* natural-green-50 */
+  --color-success-100: #E5EFE9; /* natural-green-100 */
+  --color-success-200: #CBDFD3; /* natural-green-200 */
+  --color-success-300: #B1CFBD; /* natural-green-300 */
+  --color-success-400: #97BFA7; /* natural-green-400 */
+  --color-success-500: #4A7C59; /* natural-green-500 */
+  --color-success-600: #427050; /* natural-green-600 */
+  --color-success-700: #3A6447; /* natural-green-700 */
+  --color-success-800: #32583E; /* natural-green-800 */
+  --color-success-900: #2A4C35; /* natural-green-900 */
+
+  --color-warning: #D4A574; /* warm-amber */
+  --color-warning-50: #FBF7F2; /* warm-amber-50 */
+  --color-warning-100: #F7EFE5; /* warm-amber-100 */
+  --color-warning-200: #EFDFCB; /* warm-amber-200 */
+  --color-warning-300: #E7CFB1; /* warm-amber-300 */
+  --color-warning-400: #DFBF97; /* warm-amber-400 */
+  --color-warning-500: #D4A574; /* warm-amber-500 */
+  --color-warning-600: #BF9569; /* warm-amber-600 */
+  --color-warning-700: #AA855E; /* warm-amber-700 */
+  --color-warning-800: #957553; /* warm-amber-800 */
+  --color-warning-900: #806548; /* warm-amber-900 */
+
+  --color-error: #B85450; /* muted-red */
+  --color-error-50: #F9F2F2; /* muted-red-50 */
+  --color-error-100: #F3E5E5; /* muted-red-100 */
+  --color-error-200: #E7CBCB; /* muted-red-200 */
+  --color-error-300: #DBB1B1; /* muted-red-300 */
+  --color-error-400: #CF9797; /* muted-red-400 */
+  --color-error-500: #B85450; /* muted-red-500 */
+  --color-error-600: #A64C48; /* muted-red-600 */
+  --color-error-700: #944440; /* muted-red-700 */
+  --color-error-800: #823C38; /* muted-red-800 */
+  --color-error-900: #703430; /* muted-red-900 */
+}
+
+@layer base {
+  body {
+    font-family: 'Source Sans Pro', sans-serif;
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-headlines {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+
+  .font-cta {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .font-accent {
+    font-family: 'Amiri', serif;
+  }
+}
+
+@layer components {
+  .shadow-subtle {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-prominent {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  }
+
+  .border-hairline {
+    border: 1px solid rgba(107, 107, 107, 0.15);
+  }
+
+  .border-accent-highlight {
+    border: 1px solid rgba(139, 21, 56, 0.2);
+  }
+
+  .transition-smooth {
+    transition: all 300ms ease-out;
+  }
+
+  .transition-considered {
+    transition: all 400ms ease-out;
+  }
+}
